@@ -1,5 +1,5 @@
-FROM tomcat9.0-jdk11-openjdk-slim
-RUN rm -rf usrlocaltomcatwebappsROOT
-COPY ROOT.war usrlocaltomcatwebappsROOT.war
+FROM tomcat:9-jdk11-openjdk-slim
+RUN rm -rf /usr/local/tomcat/webapps/ROOT
+COPY ROOT.war /usr/local/tomcat/webapps/ROOT.war
 EXPOSE 8080
-CMD [catalina.sh, run]
+CMD ["catalina.sh", "run"]
